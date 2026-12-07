@@ -539,9 +539,8 @@ cd /home/arduino/ArduinoApps/unoq-vision-app
 ```bash
 docker compose down
 ```
-```
 Modify your code
-```
+
 ```bash
 docker compose build --no-cache
 ```
