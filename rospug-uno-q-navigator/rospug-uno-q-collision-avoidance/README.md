@@ -1,6 +1,6 @@
 # ROSPug UNO Q Navigator v0.10.7
 
-[System diagram](SYSTEM-DIAGRAM.md) · [App Lab ZIP](rospug-uno-q-navigator/rospug-uno-q-collision-avoidance/releases/ROSPug-UNO-Q-Navigator-v0.10.7.zip) · [Hardware validation checklist](VALIDATION.md)
+[System diagram](SYSTEM-DIAGRAM.md) · [App Lab ZIP](https://github.com/robby-proj/robby-project/blob/main/rospug-uno-q-navigator/rospug-uno-q-collision-avoidance/releases/ROSPug-UNO-Q-Navigator-v0.10.7.zip) · [Hardware validation checklist](VALIDATION.md)
 
 Download the App Lab ZIP above with GitHub’s **Download raw file** button. In Arduino App Lab, import the ZIP with `app.yaml` at its root. The repository archive contains an extra folder and is intended for source browsing.
 
