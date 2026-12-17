@@ -1,1 +1,0 @@
-"""Gamepad input sidecar Brick."""
