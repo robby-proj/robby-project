@@ -1,0 +1,11 @@
+name: ROSPug UNO Q Navigator v0.10.7
+description: Control a ROSPug with Home-based Auto-Replay, USB remote, LD19 avoidance, YOLOX Nano, and Modulino controls
+ports: []
+bricks:
+- arduino:web_ui: {}
+- arduino:video_object_detection:
+    variables:
+      EI_OBJ_DETECTION_MODEL: /models/ootb/ei/yolo-x-nano.eim
+- gamepad_input: {}
+- lidar_input: {}
+icon: 🐕
